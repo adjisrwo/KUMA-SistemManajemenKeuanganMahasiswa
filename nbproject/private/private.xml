@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/theme/Theme.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/database/DatabaseConnection.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/model/User.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/model/Transaksi.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/model/Rekap.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/util/MoneyUtil.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/util/DateUtil.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/service/UserService.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/service/TransaksiService.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/LoginFrame.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/DashboardFrame.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/InputTransaksiPanel.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/RiwayatPanel.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/EditTransaksiDialog.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/LaporanPanel.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/ProfilePanel.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/app/Main.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/SidebarButton.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/StatCard.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/KumaCard.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/KumaTable.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/RoundedPanel.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/assets/icons/logo.png</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/assets/icons/wallet.png</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/assets/icons/income.png</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/assets/icons/wave.png</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/ToastNotification.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/EmptyStatePanel.java</file>
+            <file>file:/C:/Users/PT_KACBAW%20JAYA/Documents/NetBeansProjects/KumaApplication/src/ui/components/AvatarPanel.java</file>
+        </group>
+    </open-files>
+</project-private>
